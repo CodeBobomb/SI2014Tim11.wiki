@@ -1,6 +1,6 @@
 Dana 17.03.2015, obavili smo intervju sa gospodinom Deanom Cupovicom, klijentom koji je zatražio softver za obračun plata.
 
--Da li želite sistem koji će vršiti obračune plata za određenu firmu, ili želite generički sistem koji se može koristiti za različite primjene?
+**-Da li želite sistem koji će vršiti obračune plata za određenu firmu, ili želite generički sistem koji se može koristiti za različite primjene?**
 Sistem nije namijenjen za jednu firmu.Dakle želim generički sistem, koji će se moći koristiti za obračun plata za različite firme.
 
 -Da li posjedujete već neki informacioni  sistem za obračun?
