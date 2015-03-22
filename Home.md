@@ -1,5 +1,5 @@
 ## Dobrodošli na Wiki stranicu projektnog zadatka Obračun plate
-Softver Inžinjering 2014/2015, Tim 11
+###Softver Inžinjering 2014/2015, Tim 11
 
 
 ### Članovi tima:
@@ -12,4 +12,4 @@ Softver Inžinjering 2014/2015, Tim 11
 -Tatar Zana  
 
 ## Dokumentacija:
-_##[Interview](https://github.com/CodeBobomb/SI2014Tim11/wiki/Interview)_
+###_[Interview](https://github.com/CodeBobomb/SI2014Tim11/wiki/Interview)_
